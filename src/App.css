@@ -1264,3 +1264,69 @@ body {
   font-size: 13px;
   font-weight: 700;
 }
+
+/* =========================================
+   CLICK-TO-SELECT DATE PICKER
+========================================= */
+
+.date-picker-control {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.date-select-button {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid #b9c4df;
+  border-radius: 11px;
+  background: #ffffff;
+  color: #7b849b;
+  font-size: 15px;
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+.date-select-button:hover {
+  border-color: #8739e5;
+  background: #fcfaff;
+}
+
+.date-select-button:focus-visible {
+  outline: none;
+  border-color: #8739e5;
+  box-shadow: 0 0 0 3px rgba(135, 57, 229, 0.12);
+}
+
+.date-select-button svg {
+  flex-shrink: 0;
+  color: #7934d2;
+}
+
+.date-select-button.date-selected {
+  color: #172044;
+  font-weight: 600;
+}
+
+/* Native calendar input used behind the button */
+.native-date-picker {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  left: 0;
+  bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .date-select-button {
+    height: 46px;
+    font-size: 14px;
+  }
+}
