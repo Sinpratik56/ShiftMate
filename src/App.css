@@ -1249,3 +1249,18 @@ body {
   }
 
 }
+.footer-copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  color: #7b849b;
+  font-size: 12px;
+  text-align: right;
+}
+
+.created-by {
+  color: #5925a5;
+  font-size: 13px;
+  font-weight: 700;
+}

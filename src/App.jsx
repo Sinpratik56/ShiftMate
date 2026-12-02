@@ -184,7 +184,8 @@ function App() {
         </div>
 
         <div className="footer-copyright">
-          © {new Date().getFullYear()} ShiftMate
+          <span>© {new Date().getFullYear()} ShiftMate</span>
+          <span className="created-by">Created by Pratik Singh</span>
         </div>
 
       </footer>
